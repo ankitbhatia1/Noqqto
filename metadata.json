@@ -1,0 +1,6 @@
+{
+  "name": "Noqqto Growth Intelligence",
+  "description": "An AI-powered growth intelligence platform that analyzes website domains and provides actionable SEO and revenue insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
